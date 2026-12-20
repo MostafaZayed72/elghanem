@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 120" fill="none">
+  <rect x="4" y="4" width="332" height="112" rx="24" fill="#121214" stroke="#F47920" stroke-width="5"/>
+  <!-- Speed lines -->
+  <rect x="20" y="40" width="22" height="5" rx="2.5" fill="#F47920"/>
+  <rect x="14" y="53" width="28" height="5" rx="2.5" fill="#F47920"/>
+  <rect x="22" y="66" width="20" height="5" rx="2.5" fill="#F47920"/>
+  <!-- Truck body (facing left) -->
+  <path d="M52 54C52 49.5817 55.5817 46 60 46H74V76H46V64L52 54Z" fill="#F47920"/>
+  <path d="M54 54L58 49H70V59H50L54 54Z" fill="#121214"/>
+  <rect x="77" y="34" width="56" height="42" rx="5" fill="#F47920"/>
+  <!-- Truck wheels -->
+  <circle cx="58" cy="78" r="8" fill="#121214" stroke="#FFFFFF" stroke-width="3"/>
+  <circle cx="58" cy="78" r="2.5" fill="#F47920"/>
+  <circle cx="116" cy="78" r="8" fill="#121214" stroke="#FFFFFF" stroke-width="3"/>
+  <circle cx="116" cy="78" r="2.5" fill="#F47920"/>
+  <!-- Arabic Brand Text -->
+  <text x="238" y="60" text-anchor="middle" fill="#FFFFFF" font-family="IBM Plex Sans Arabic, Arial, sans-serif" font-size="40" font-weight="800">الغانم</text>
+  <text x="238" y="92" text-anchor="middle" fill="#F47920" font-family="IBM Plex Sans Arabic, Arial, sans-serif" font-size="16" font-weight="700">لنقل ورفع الأثاث</text>
+</svg>
