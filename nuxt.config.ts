@@ -42,7 +42,7 @@ export default defineNuxtConfig({
         },
       ],
       link: [
-        { rel: 'icon', type: 'image/svg+xml', href: '/images/elghanem-logo.svg' },
+        { rel: 'icon', type: 'image/jpeg', href: '/images/logo.jpg' },
       ],
     },
   },

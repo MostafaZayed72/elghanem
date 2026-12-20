@@ -24,7 +24,7 @@ const relatedArticles = computed(() =>
 const config = useRuntimeConfig()
 const requestUrl = useRequestURL()
 const siteOrigin = requestUrl.origin || config.public.siteUrl
-const articleImageUrl = computed(() => `${siteOrigin}${article.value?.image || '/images/elghanem-logo.svg'}`)
+const articleImageUrl = computed(() => `${siteOrigin}${article.value?.image || '/images/logo.jpg'}`)
 
 useSeoMeta({
   title: () => article.value?.seoTitle || businessInfo.fullName,

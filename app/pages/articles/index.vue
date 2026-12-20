@@ -4,7 +4,7 @@ import { businessInfo, getPublishedArticles } from '~/data/business'
 const config = useRuntimeConfig()
 const requestUrl = useRequestURL()
 const siteOrigin = requestUrl.origin || config.public.siteUrl
-const ogImageUrl = `${siteOrigin}/images/elghanem-logo.svg`
+const ogImageUrl = `${siteOrigin}/images/logo.jpg`
 const canonicalUrl = `${siteOrigin}/articles`
 
 useHead({

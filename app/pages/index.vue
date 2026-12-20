@@ -5,7 +5,7 @@ const config = useRuntimeConfig()
 const requestUrl = useRequestURL()
 const siteOrigin = requestUrl.origin || config.public.siteUrl
 const canonicalUrl = `${siteOrigin}/`
-const ogImageUrl = `${siteOrigin}/images/elghanem-logo.svg`
+const ogImageUrl = `${siteOrigin}/images/logo.jpg`
 
 useSeoMeta({
   title: `${businessInfo.name} | لنقل ورفع الأثاث`,
