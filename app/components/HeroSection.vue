@@ -14,6 +14,7 @@ import { businessInfo } from '~/data/business'
       muted
       playsinline
       preload="metadata"
+      poster="/images/hero-poster.jpg"
       aria-hidden="true"
       class="pointer-events-none absolute inset-0 h-full w-full object-cover object-center"
     >
