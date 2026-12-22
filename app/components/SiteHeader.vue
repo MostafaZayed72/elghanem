@@ -32,12 +32,12 @@ function closeMenu() {
       </NuxtLink>
 
       <!-- Desktop Nav -->
-      <nav class="hidden items-center gap-7 lg:flex" aria-label="التنقل الرئيسي">
+      <nav class="hidden items-center gap-2 lg:flex" aria-label="التنقل الرئيسي">
         <NuxtLink
           v-for="link in navLinks"
           :key="link.to"
           :to="link.to"
-          class="text-sm font-medium text-slate-600 transition-colors hover:text-[#F47920] dark:text-slate-300 dark:hover:text-[#F47920]"
+          class="rounded-xl px-3.5 py-2 text-[15px] font-semibold text-slate-700 transition-colors hover:bg-slate-100 hover:text-[#F47920] dark:text-slate-100 dark:hover:bg-white/10 dark:hover:text-[#F47920]"
         >
           {{ link.label }}
         </NuxtLink>
@@ -47,7 +47,7 @@ function closeMenu() {
       <div class="flex items-center gap-2.5">
         <a
           :href="businessInfo.phones[0].tel"
-          class="hidden items-center gap-2 rounded-xl bg-[#F47920] px-4 py-2 text-sm font-bold text-white shadow-sm shadow-[#F47920]/25 transition hover:bg-[#ff8c38] sm:inline-flex"
+          class="hidden items-center gap-2 rounded-xl bg-[#F47920] px-4 py-2.5 text-[15px] font-bold text-white shadow-sm shadow-[#F47920]/25 transition hover:bg-[#ff8c38] sm:inline-flex"
         >
           <svg
             xmlns="http://www.w3.org/2000/svg"
